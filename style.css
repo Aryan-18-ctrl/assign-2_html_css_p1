@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+
+}
+
+html,body{
+    width:100%;
+   min-height: 100%;
+    background: #f0f0f0;
+
+}
+
+
+
+
+
+
+.section-hero{
+        background: #f0f0f0;
+height:100%;
+
+
+        
+}
+.container{
+    width: 1450px;
+    height:100%;
+    margin: auto ;
+    padding: 30px;
+
+}
+.top-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap:6px;
+}
+
+.logodiv{
+    width:100px;
+}
+
+
+ .logo ,img{
+    width: 100%;
+}
+
+
+.top-header-content{
+    width:890px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+   h1{
+        font-size: 50px;
+        width:78%;
+        color:#581719;
+    }
+
+
+
+    p{
+
+        margin-top: 20px;
+        font-size: 12px;
+        width:50%;
+        line-height: 18px;
+    }
+}
+
+.paradiv{
+    width: 80%;
+    display: flex;
+    justify-content: flex-end;
+    color:#866e6e;
+}
+
+.headDiv{
+    display: flex;
+    justify-content: flex-end;
+    width: 80%;
+}
+
+.sechead{
+    width: fit-content;
+    text-align: right;
+    margin-left: auto;
+    
+}
+
+.sideHead{
+    text-align: right;
+ color:#886363;
+
+}
+
+
+.ourhead{
+    color:#875a5a;
+span{
+    display: inline-block;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom:8px;
+    border-bottom: 2px solid #581719;
+}
+
+}
+.cardPart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+.card-container{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    gap:10px;
+}
+
+
+.card{
+    width:200px;
+    height:260px;
+                transition: all 0.3s ease;
+
+    border-radius:20px;
+
+    img{
+        width: 100%;
+        height: 100%;
+    border-radius:20px;
+                transition: all 0.3s ease;
+                object-fit: cover;
+
+    }
+
+}
+
+
+.card:hover{
+    scale:1.03;
+box-shadow: rgba(93, 69, 50, 0.938) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+
+
+
+
+
+    .bottomdiv{
+
+width:100%;
+text-align: center;
+margin-top: 30px;
+        h1{
+        font-size: 50px;
+        width:50%;
+        color:#581719;
+        text-align: center;
+        margin:0 auto;
+    }
+
+        p{
+              margin-top: 12px;
+        font-size: 12px;
+        width:30%;
+        line-height: 18px;
+        text-align: center;
+                margin:0 auto;
+
+    color:#866e6e;
+
+            
+        }
+    }
